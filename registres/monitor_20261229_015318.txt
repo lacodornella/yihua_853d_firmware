@@ -1,0 +1,661 @@
+01:53:19   PB08 (pota 45)  ja no canvia sense parar
+01:53:19   PB09 (pota 46)  ja no canvia sense parar
+01:53:19 [  282.343] PB08 (pota 45)  0 -> 1
+01:53:19 [  282.344] PB09 (pota 46)  0 -> 1
+01:53:19 [  282.450] PB08 (pota 45)  1 -> 0
+01:53:19 [  282.452] PB08 (pota 45)  0 -> 1
+01:53:19 [  282.547] PB08 (pota 45)  1 -> 0
+01:53:19 [  282.619] PB09 (pota 46)  1 -> 0
+01:53:19 [  282.620] PB09 (pota 46)  0 -> 1
+01:53:19 [  282.723] PB09 (pota 46)  1 -> 0
+01:53:20   PB08 (pota 45)     10 flancs/s (pujades 5, baixades 5)
+01:53:20   PB09 (pota 46)      6 flancs/s (pujades 3, baixades 3)
+01:53:21   PB08 (pota 45)  ja no canvia sense parar
+01:53:21   PB09 (pota 46)  ja no canvia sense parar
+01:53:21 [  284.343] PB08 (pota 45)  0 -> 1
+01:53:21 [  284.344] PB09 (pota 46)  0 -> 1
+01:53:21 [  284.450] PB08 (pota 45)  1 -> 0
+01:53:21 [  284.452] PB08 (pota 45)  0 -> 1
+01:53:21 [  284.547] PB08 (pota 45)  1 -> 0
+01:53:21 [  284.619] PB09 (pota 46)  1 -> 0
+01:53:21 [  284.620] PB09 (pota 46)  0 -> 1
+01:53:21 [  284.724] PB09 (pota 46)  1 -> 0
+01:53:22   PB08 (pota 45)     10 flancs/s (pujades 5, baixades 5)
+01:53:22   PB09 (pota 46)      6 flancs/s (pujades 3, baixades 3)
+01:53:23   PB08 (pota 45)  ja no canvia sense parar
+01:53:23   PB09 (pota 46)  ja no canvia sense parar
+01:53:23 [  286.343] PB08 (pota 45)  0 -> 1
+01:53:23 [  286.344] PB09 (pota 46)  0 -> 1
+01:53:23 [  286.450] PB08 (pota 45)  1 -> 0
+01:53:23 [  286.451] PB08 (pota 45)  0 -> 1
+01:53:23 [  286.547] PB08 (pota 45)  1 -> 0
+01:53:23 [  286.618] PB09 (pota 46)  1 -> 0
+01:53:23 [  286.620] PB09 (pota 46)  0 -> 1
+01:53:23 [  286.722] PB09 (pota 46)  1 -> 0
+01:53:24   PB08 (pota 45)     10 flancs/s (pujades 5, baixades 5)
+01:53:24   PB09 (pota 46)      6 flancs/s (pujades 3, baixades 3)
+01:53:25   PB08 (pota 45)  ja no canvia sense parar
+01:53:25   PB09 (pota 46)  ja no canvia sense parar
+01:53:25 [  288.343] PB08 (pota 45)  0 -> 1
+01:53:25 [  288.344] PB09 (pota 46)  0 -> 1
+01:53:25 [  288.450] PB08 (pota 45)  1 -> 0
+01:53:25 [  288.452] PB08 (pota 45)  0 -> 1
+01:53:25 [  288.546] PB08 (pota 45)  1 -> 0
+01:53:25 [  288.617] PB09 (pota 46)  1 -> 0
+01:53:25 [  288.619] PB09 (pota 46)  0 -> 1
+01:53:25 [  288.721] PB09 (pota 46)  1 -> 0
+01:53:26   PB08 (pota 45)     10 flancs/s (pujades 5, baixades 5)
+01:53:26   PB09 (pota 46)      6 flancs/s (pujades 3, baixades 3)
+01:53:27   PB08 (pota 45)  ja no canvia sense parar
+01:53:27   PB09 (pota 46)  ja no canvia sense parar
+01:53:27 [  290.343] PB08 (pota 45)  0 -> 1
+01:53:27 [  290.344] PB09 (pota 46)  0 -> 1
+01:53:27 [  290.450] PB08 (pota 45)  1 -> 0
+01:53:27 [  290.452] PB08 (pota 45)  0 -> 1
+01:53:27 [  290.547] PB08 (pota 45)  1 -> 0
+01:53:27 [  290.618] PB09 (pota 46)  1 -> 0
+01:53:27 [  290.620] PB09 (pota 46)  0 -> 1
+01:53:27 [  290.722] PB09 (pota 46)  1 -> 0
+01:53:28   PB08 (pota 45)     10 flancs/s (pujades 5, baixades 5)
+01:53:28   PB09 (pota 46)      6 flancs/s (pujades 3, baixades 3)
+01:53:29   PB08 (pota 45)  ja no canvia sense parar
+01:53:29   PB09 (pota 46)  ja no canvia sense parar
+01:53:29 [  292.343] PB08 (pota 45)  0 -> 1
+01:53:29 [  292.344] PB09 (pota 46)  0 -> 1
+01:53:29 [  292.450] PB08 (pota 45)  1 -> 0
+01:53:29 [  292.451] PB08 (pota 45)  0 -> 1
+01:53:29 [  292.548] PB08 (pota 45)  1 -> 0
+01:53:29 [  292.618] PB09 (pota 46)  1 -> 0
+01:53:29 [  292.620] PB09 (pota 46)  0 -> 1
+01:53:29 [  292.723] PB09 (pota 46)  1 -> 0
+01:53:29 > m
+01:53:29 ADC cada segon: SI
+01:53:30   PB08 (pota 45)     10 flancs/s (pujades 5, baixades 5)
+01:53:30   PB09 (pota 46)      6 flancs/s (pujades 3, baixades 3)
+01:53:30 
+01:53:30 --- ADC, valor cru 0..4095 (4095 = tensio d'alimentacio del micro) ---
+01:53:30 PA00 (pota 10)    3   min    2  max    3
+01:53:30 PA01 (pota 11)    3   min    2  max    3
+01:53:30 PA02 (pota 12)    3   min    2  max    3
+01:53:30 PA03 (pota 13)    3   min    2  max    3
+01:53:30 PA04 (pota 14) 2903   min 2798  max 3016
+01:53:30 PA05 (pota 15)    3   min    2  max    3
+01:53:30 PA06 (pota 16)  733   min  730  max  753  [temperatura soldador (probable)]
+01:53:30 PA07 (pota 17)    3   min    2  max    3  [temperatura aire calent]
+01:53:30 PB00 (pota 18) 4067   min 4059  max 4090  [potenciometre AIR]
+01:53:30 PB01 (pota 19)  no es mesura  [PROTEGIT: escalfador del soldador]
+01:53:30 PB02 (pota 20)    4   min    3  max   24  [suport soldador (probable)]  (mesurat sense pull-up)
+01:53:30 PB10 (pota 21)  no es mesura  [PROTEGIT: triac aire calent, 230 V]
+01:53:30 PB11 (pota 22)  no es mesura  [PROTEGIT: rele aire calent, 230 V]
+01:53:30 PB12 (pota 25)    3   min    2  max    3
+01:53:30 PB13 (pota 26)  290   min  261  max  336
+01:53:30 PB15 (pota 28) 2234   min 2071  max 2405
+01:53:30 Ref. interna 1,2 V  974   min  966  max  995   (VCC aprox = 1,2 x 4095 / valor)
+01:53:30 [  293.572] PB15 (pota 28)  0 -> 1
+01:53:30 [  293.735] PB15 (pota 28)  0 -> 1
+01:53:31 [  293.894] PB15 (pota 28)  1 -> 0
+01:53:31   PB08 (pota 45)  ja no canvia sense parar
+01:53:31   PB09 (pota 46)  ja no canvia sense parar
+01:53:31 
+01:53:31 --- ADC, valor cru 0..4095 (4095 = tensio d'alimentacio del micro) ---
+01:53:31 PA00 (pota 10)    3   min    2  max    4
+01:53:31 PA01 (pota 11)    3   min    2  max    3
+01:53:31 PA02 (pota 12)    3   min    2  max    3
+01:53:31 PA03 (pota 13)    3   min    2  max    3
+01:53:31 PA04 (pota 14) 2916   min 2798  max 3014
+01:53:31 PA05 (pota 15)    3   min    2  max    4
+01:53:31 PA06 (pota 16)  732   min  731  max  746  [temperatura soldador (probable)]
+01:53:31 PA07 (pota 17)    3   min    2  max    4  [temperatura aire calent]
+01:53:31 PB00 (pota 18) 4065   min 3966  max 4095  [potenciometre AIR]
+01:53:31 PB01 (pota 19)  no es mesura  [PROTEGIT: escalfador del soldador]
+01:53:31 PB02 (pota 20)    4   min    3  max   24  [suport soldador (probable)]  (mesurat sense pull-up)
+01:53:31 PB10 (pota 21)  no es mesura  [PROTEGIT: triac aire calent, 230 V]
+01:53:31 PB11 (pota 22)  no es mesura  [PROTEGIT: rele aire calent, 230 V]
+01:53:31 PB12 (pota 25)    3   min    2  max    3
+01:53:31 PB13 (pota 26)  290   min  251  max  336
+01:53:31 PB15 (pota 28) 2301   min 2142  max 2450
+01:53:31 Ref. interna 1,2 V  973   min  970  max  991   (VCC aprox = 1,2 x 4095 / valor)
+01:53:31 [  294.343] PB08 (pota 45)  0 -> 1
+01:53:31 [  294.344] PB09 (pota 46)  0 -> 1
+01:53:31 [  294.569] PB15 (pota 28)  0 -> 1
+01:53:31 [  294.710] PB15 (pota 28)  0 -> 1
+01:53:32 [  294.848] PB08 (pota 45)  1 -> 0
+01:53:32 [  294.850] PB08 (pota 45)  0 -> 1
+01:53:32 [  294.946] PB08 (pota 45)  1 -> 0
+01:53:32 [  295.014] PB15 (pota 28)  1 -> 0
+01:53:32 [  295.079] PB09 (pota 46)  1 -> 0
+01:53:32 [  295.081] PB09 (pota 46)  0 -> 1
+01:53:32 [  295.185] PB09 (pota 46)  1 -> 0
+01:53:32   PB08 (pota 45)     12 flancs/s (pujades 6, baixades 6)
+01:53:32   PB09 (pota 46)      7 flancs/s (pujades 4, baixades 3)
+01:53:32 
+01:53:32 --- ADC, valor cru 0..4095 (4095 = tensio d'alimentacio del micro) ---
+01:53:32 PA00 (pota 10)    3   min    2  max    3
+01:53:32 PA01 (pota 11)    3   min    2  max    3
+01:53:32 PA02 (pota 12)    3   min    2  max    3
+01:53:32 PA03 (pota 13)    3   min    2  max    3
+01:53:32 PA04 (pota 14) 2902   min 2795  max 3022
+01:53:32 PA05 (pota 15)    3   min    2  max    3
+01:53:32 PA06 (pota 16)  732   min  731  max  750  [temperatura soldador (probable)]
+01:53:32 PA07 (pota 17)    3   min    2  max    3  [temperatura aire calent]
+01:53:32 PB00 (pota 18) 4067   min 4060  max 4095  [potenciometre AIR]
+01:53:32 PB01 (pota 19)  no es mesura  [PROTEGIT: escalfador del soldador]
+01:53:32 PB02 (pota 20)    4   min    3  max   24  [suport soldador (probable)]  (mesurat sense pull-up)
+01:53:32 PB10 (pota 21)  no es mesura  [PROTEGIT: triac aire calent, 230 V]
+01:53:32 PB11 (pota 22)  no es mesura  [PROTEGIT: rele aire calent, 230 V]
+01:53:32 PB12 (pota 25)    3   min    2  max    3
+01:53:32 PB13 (pota 26)  290   min  250  max  336
+01:53:32 PB15 (pota 28) 2469   min 2306  max 2620
+01:53:32 Ref. interna 1,2 V  974   min  966  max 1001   (VCC aprox = 1,2 x 4095 / valor)
+01:53:32 [  295.543] PB15 (pota 28)  0 -> 1
+01:53:33 > m
+01:53:33 [  295.914] PB15 (pota 28)  1 -> 0
+01:53:33 ADC cada segon: NO
+01:53:33   PB08 (pota 45)  ja no canvia sense parar
+01:53:33   PB09 (pota 46)  ja no canvia sense parar
+01:53:33 [  296.343] PB08 (pota 45)  0 -> 1
+01:53:33 [  296.344] PB09 (pota 46)  0 -> 1
+01:53:33 [  296.450] PB08 (pota 45)  1 -> 0
+01:53:33 [  296.452] PB08 (pota 45)  0 -> 1
+01:53:33 [  296.548] PB08 (pota 45)  1 -> 0
+01:53:33 [  296.619] PB09 (pota 46)  1 -> 0
+01:53:33 [  296.620] PB09 (pota 46)  0 -> 1
+01:53:33 [  296.723] PB09 (pota 46)  1 -> 0
+01:53:34 > m
+01:53:34 ADC cada segon: SI
+01:53:34   PB08 (pota 45)     10 flancs/s (pujades 5, baixades 5)
+01:53:34   PB09 (pota 46)      7 flancs/s (pujades 4, baixades 3)
+01:53:34 
+01:53:34 --- ADC, valor cru 0..4095 (4095 = tensio d'alimentacio del micro) ---
+01:53:34 PA00 (pota 10)    3   min    2  max    3
+01:53:34 PA01 (pota 11)    3   min    2  max    3
+01:53:34 PA02 (pota 12)    3   min    2  max    3
+01:53:34 PA03 (pota 13)    3   min    2  max    3
+01:53:34 PA04 (pota 14) 2886   min 2778  max 3006
+01:53:34 PA05 (pota 15)    3   min    2  max    4
+01:53:34 PA06 (pota 16)  733   min  731  max  747  [temperatura soldador (probable)]
+01:53:34 PA07 (pota 17)    3   min    2  max    3  [temperatura aire calent]
+01:53:34 PB00 (pota 18) 4067   min 4060  max 4070  [potenciometre AIR]
+01:53:34 PB01 (pota 19)  no es mesura  [PROTEGIT: escalfador del soldador]
+01:53:34 PB02 (pota 20)    4   min    3  max   24  [suport soldador (probable)]  (mesurat sense pull-up)
+01:53:34 PB10 (pota 21)  no es mesura  [PROTEGIT: triac aire calent, 230 V]
+01:53:34 PB11 (pota 22)  no es mesura  [PROTEGIT: rele aire calent, 230 V]
+01:53:34 PB12 (pota 25)    3   min    2  max    3
+01:53:34 PB13 (pota 26)  290   min  258  max  333
+01:53:34 PB15 (pota 28) 2270   min 2118  max 2416
+01:53:34 Ref. interna 1,2 V  974   min  970  max  999   (VCC aprox = 1,2 x 4095 / valor)
+01:53:34 [  297.572] PB15 (pota 28)  0 -> 1
+01:53:34 [  297.734] PB15 (pota 28)  0 -> 1
+01:53:35 [  297.901] PB15 (pota 28)  1 -> 0
+01:53:35   PB08 (pota 45)  ja no canvia sense parar
+01:53:35   PB09 (pota 46)  ja no canvia sense parar
+01:53:35 
+01:53:35 --- ADC, valor cru 0..4095 (4095 = tensio d'alimentacio del micro) ---
+01:53:35 PA00 (pota 10)    3   min    2  max    3
+01:53:35 PA01 (pota 11)    3   min    2  max    3
+01:53:35 PA02 (pota 12)    3   min    2  max    3
+01:53:35 PA03 (pota 13)    3   min    2  max    3
+01:53:35 PA04 (pota 14) 2920   min 2788  max 3030
+01:53:35 PA05 (pota 15)    3   min    2  max    4
+01:53:35 PA06 (pota 16)  733   min  731  max  751  [temperatura soldador (probable)]
+01:53:35 PA07 (pota 17)    3   min    2  max    3  [temperatura aire calent]
+01:53:35 PB00 (pota 18) 4065   min 3976  max 4095  [potenciometre AIR]
+01:53:35 PB01 (pota 19)  no es mesura  [PROTEGIT: escalfador del soldador]
+01:53:35 PB02 (pota 20)    4   min    3  max   24  [suport soldador (probable)]  (mesurat sense pull-up)
+01:53:35 PB10 (pota 21)  no es mesura  [PROTEGIT: triac aire calent, 230 V]
+01:53:35 PB11 (pota 22)  no es mesura  [PROTEGIT: rele aire calent, 230 V]
+01:53:35 PB12 (pota 25)    3   min    2  max    3
+01:53:35 PB13 (pota 26)  290   min  262  max  336
+01:53:35 PB15 (pota 28) 2318   min 2167  max 2474
+01:53:35 Ref. interna 1,2 V  975   min  972  max  994   (VCC aprox = 1,2 x 4095 / valor)
+01:53:35 [  298.343] PB08 (pota 45)  0 -> 1
+01:53:35 [  298.344] PB09 (pota 46)  0 -> 1
+01:53:35 [  298.568] PB15 (pota 28)  0 -> 1
+01:53:35 [  298.710] PB15 (pota 28)  0 -> 1
+01:53:36 [  298.848] PB08 (pota 45)  1 -> 0
+01:53:36 [  298.849] PB08 (pota 45)  0 -> 1
+01:53:36 [  298.944] PB08 (pota 45)  1 -> 0
+01:53:36 [  299.015] PB09 (pota 46)  1 -> 0
+01:53:36 [  299.017] PB09 (pota 46)  0 -> 1
+01:53:36 [  299.079] PB15 (pota 28)  1 -> 0
+01:53:36 [  299.168] PB09 (pota 46)  1 -> 0
+01:53:36   PB08 (pota 45)     10 flancs/s (pujades 5, baixades 5)
+01:53:36   PB09 (pota 46)      7 flancs/s (pujades 4, baixades 3)
+01:53:36 
+01:53:36 --- ADC, valor cru 0..4095 (4095 = tensio d'alimentacio del micro) ---
+01:53:36 PA00 (pota 10)    3   min    2  max    3
+01:53:36 PA01 (pota 11)    3   min    2  max    3
+01:53:36 PA02 (pota 12)    3   min    2  max    3
+01:53:36 PA03 (pota 13)    3   min    2  max    4
+01:53:36 PA04 (pota 14) 2918   min 2796  max 3038
+01:53:36 PA05 (pota 15)    3   min    3  max    3
+01:53:36 PA06 (pota 16)  733   min  731  max  749  [temperatura soldador (probable)]
+01:53:36 PA07 (pota 17)    3   min    2  max    3  [temperatura aire calent]
+01:53:36 PB00 (pota 18) 4066   min 4030  max 4095  [potenciometre AIR]
+01:53:36 PB01 (pota 19)  no es mesura  [PROTEGIT: escalfador del soldador]
+01:53:36 PB02 (pota 20)    4   min    3  max   24  [suport soldador (probable)]  (mesurat sense pull-up)
+01:53:36 PB10 (pota 21)  no es mesura  [PROTEGIT: triac aire calent, 230 V]
+01:53:36 PB11 (pota 22)  no es mesura  [PROTEGIT: rele aire calent, 230 V]
+01:53:36 PB12 (pota 25)    3   min    2  max    3
+01:53:36 PB13 (pota 26)  290   min  259  max  337
+01:53:36 PB15 (pota 28) 2476   min 2318  max 2646
+01:53:36 Ref. interna 1,2 V  975   min  966  max 1003   (VCC aprox = 1,2 x 4095 / valor)
+01:53:36 [  299.542] PB15 (pota 28)  0 -> 1
+01:53:37 [  299.916] PB15 (pota 28)  1 -> 0
+01:53:37 > m
+01:53:37 ADC cada segon: NO
+01:53:37   PB08 (pota 45)  ja no canvia sense parar
+01:53:37   PB09 (pota 46)  ja no canvia sense parar
+01:53:37 [  300.343] PB08 (pota 45)  0 -> 1
+01:53:37 [  300.344] PB09 (pota 46)  0 -> 1
+01:53:37 [  300.450] PB08 (pota 45)  1 -> 0
+01:53:37 [  300.452] PB08 (pota 45)  0 -> 1
+01:53:37 [  300.547] PB08 (pota 45)  1 -> 0
+01:53:37 [  300.617] PB09 (pota 46)  1 -> 0
+01:53:37 [  300.619] PB09 (pota 46)  0 -> 1
+01:53:37 [  300.721] PB09 (pota 46)  1 -> 0
+01:53:38   PB08 (pota 45)     10 flancs/s (pujades 5, baixades 5)
+01:53:38   PB09 (pota 46)      6 flancs/s (pujades 3, baixades 3)
+01:53:39   PB08 (pota 45)  ja no canvia sense parar
+01:53:39   PB09 (pota 46)  ja no canvia sense parar
+01:53:39 [  302.343] PB08 (pota 45)  0 -> 1
+01:53:39 [  302.344] PB09 (pota 46)  0 -> 1
+01:53:39 [  302.450] PB08 (pota 45)  1 -> 0
+01:53:39 [  302.451] PB08 (pota 45)  0 -> 1
+01:53:39 [  302.546] PB08 (pota 45)  1 -> 0
+01:53:39 [  302.617] PB09 (pota 46)  1 -> 0
+01:53:39 [  302.619] PB09 (pota 46)  0 -> 1
+01:53:39 [  302.721] PB09 (pota 46)  1 -> 0
+01:53:40   PB08 (pota 45)     10 flancs/s (pujades 5, baixades 5)
+01:53:40   PB09 (pota 46)      6 flancs/s (pujades 3, baixades 3)
+01:53:41   PB08 (pota 45)  ja no canvia sense parar
+01:53:41   PB09 (pota 46)  ja no canvia sense parar
+01:53:41 [  304.343] PB08 (pota 45)  0 -> 1
+01:53:41 [  304.344] PB09 (pota 46)  0 -> 1
+01:53:41 [  304.450] PB08 (pota 45)  1 -> 0
+01:53:41 [  304.451] PB08 (pota 45)  0 -> 1
+01:53:41 [  304.547] PB08 (pota 45)  1 -> 0
+01:53:41 [  304.619] PB09 (pota 46)  1 -> 0
+01:53:41 [  304.621] PB09 (pota 46)  0 -> 1
+01:53:41 [  304.723] PB09 (pota 46)  1 -> 0
+01:53:42   PB08 (pota 45)     10 flancs/s (pujades 5, baixades 5)
+01:53:42   PB09 (pota 46)      6 flancs/s (pujades 3, baixades 3)
+01:53:43   PB08 (pota 45)  ja no canvia sense parar
+01:53:43   PB09 (pota 46)  ja no canvia sense parar
+01:53:43 [  306.343] PB08 (pota 45)  0 -> 1
+01:53:43 [  306.344] PB09 (pota 46)  0 -> 1
+01:53:43 [  306.450] PB08 (pota 45)  1 -> 0
+01:53:43 [  306.451] PB08 (pota 45)  0 -> 1
+01:53:43 [  306.547] PB08 (pota 45)  1 -> 0
+01:53:43 [  306.618] PB09 (pota 46)  1 -> 0
+01:53:43 [  306.620] PB09 (pota 46)  0 -> 1
+01:53:43 [  306.721] PB09 (pota 46)  1 -> 0
+01:53:44   PB08 (pota 45)     10 flancs/s (pujades 5, baixades 5)
+01:53:44   PB09 (pota 46)      6 flancs/s (pujades 3, baixades 3)
+01:53:45   PB08 (pota 45)  ja no canvia sense parar
+01:53:45   PB09 (pota 46)  ja no canvia sense parar
+01:53:45 [  308.343] PB08 (pota 45)  0 -> 1
+01:53:45 [  308.344] PB09 (pota 46)  0 -> 1
+01:53:45 [  308.450] PB08 (pota 45)  1 -> 0
+01:53:45 [  308.451] PB08 (pota 45)  0 -> 1
+01:53:45 [  308.546] PB08 (pota 45)  1 -> 0
+01:53:45 [  308.616] PB09 (pota 46)  1 -> 0
+01:53:45 [  308.618] PB09 (pota 46)  0 -> 1
+01:53:45 [  308.719] PB09 (pota 46)  1 -> 0
+01:53:46   PB08 (pota 45)     10 flancs/s (pujades 5, baixades 5)
+01:53:46   PB09 (pota 46)      6 flancs/s (pujades 3, baixades 3)
+01:53:47   PB08 (pota 45)  ja no canvia sense parar
+01:53:47   PB09 (pota 46)  ja no canvia sense parar
+01:53:47 [  310.343] PB08 (pota 45)  0 -> 1
+01:53:47 [  310.344] PB09 (pota 46)  0 -> 1
+01:53:47 [  310.450] PB08 (pota 45)  1 -> 0
+01:53:47 [  310.451] PB08 (pota 45)  0 -> 1
+01:53:47 [  310.546] PB08 (pota 45)  1 -> 0
+01:53:47 [  310.617] PB09 (pota 46)  1 -> 0
+01:53:47 [  310.618] PB09 (pota 46)  0 -> 1
+01:53:47 [  310.720] PB09 (pota 46)  1 -> 0
+01:53:48 > m
+01:53:48 ADC cada segon: SI
+01:53:48   PB08 (pota 45)     10 flancs/s (pujades 5, baixades 5)
+01:53:48   PB09 (pota 46)      6 flancs/s (pujades 3, baixades 3)
+01:53:48 
+01:53:48 --- ADC, valor cru 0..4095 (4095 = tensio d'alimentacio del micro) ---
+01:53:48 PA00 (pota 10)    3   min    2  max    3
+01:53:48 PA01 (pota 11)    3   min    2  max    3
+01:53:48 PA02 (pota 12)    3   min    2  max    3
+01:53:48 PA03 (pota 13)    3   min    2  max    3
+01:53:48 PA04 (pota 14) 2961   min 2866  max 3080
+01:53:48 PA05 (pota 15)    3   min    2  max    3
+01:53:48 PA06 (pota 16)  733   min  731  max  748  [temperatura soldador (probable)]
+01:53:48 PA07 (pota 17)    3   min    3  max    3  [temperatura aire calent]
+01:53:48 PB00 (pota 18) 2209   min 2202  max 2260  [potenciometre AIR]
+01:53:48 PB01 (pota 19)  no es mesura  [PROTEGIT: escalfador del soldador]
+01:53:48 PB02 (pota 20)    4   min    3  max   24  [suport soldador (probable)]  (mesurat sense pull-up)
+01:53:48 PB10 (pota 21)  no es mesura  [PROTEGIT: triac aire calent, 230 V]
+01:53:48 PB11 (pota 22)  no es mesura  [PROTEGIT: rele aire calent, 230 V]
+01:53:48 PB12 (pota 25)    3   min    2  max    3
+01:53:48 PB13 (pota 26)  289   min  261  max  336
+01:53:48 PB15 (pota 28) 2233   min 2080  max 2390
+01:53:48 Ref. interna 1,2 V  974   min  968  max  997   (VCC aprox = 1,2 x 4095 / valor)
+01:53:48 [  311.565] PB00 (pota 18)  0 -> 1  [potenciometre AIR]
+01:53:48 [  311.573] PB15 (pota 28)  0 -> 1
+01:53:48 [  311.735] PB15 (pota 28)  0 -> 1
+01:53:49 [  311.924] PB15 (pota 28)  1 -> 0
+01:53:49   PB08 (pota 45)  ja no canvia sense parar
+01:53:49   PB09 (pota 46)  ja no canvia sense parar
+01:53:49 
+01:53:49 --- ADC, valor cru 0..4095 (4095 = tensio d'alimentacio del micro) ---
+01:53:49 PA00 (pota 10)    3   min    2  max    3
+01:53:49 PA01 (pota 11)    3   min    2  max    3
+01:53:49 PA02 (pota 12)    3   min    2  max    3
+01:53:49 PA03 (pota 13)    3   min    2  max    3
+01:53:49 PA04 (pota 14) 2967   min 2852  max 3083
+01:53:49 PA05 (pota 15)    3   min    2  max    3
+01:53:49 PA06 (pota 16)  733   min  731  max  750  [temperatura soldador (probable)]
+01:53:49 PA07 (pota 17)    3   min    2  max    3  [temperatura aire calent]
+01:53:49 PB00 (pota 18) 2163   min 2157  max 2212  [potenciometre AIR]
+01:53:49 PB01 (pota 19)  no es mesura  [PROTEGIT: escalfador del soldador]
+01:53:49 PB02 (pota 20)    4   min    3  max   24  [suport soldador (probable)]  (mesurat sense pull-up)
+01:53:49 PB10 (pota 21)  no es mesura  [PROTEGIT: triac aire calent, 230 V]
+01:53:49 PB11 (pota 22)  no es mesura  [PROTEGIT: rele aire calent, 230 V]
+01:53:49 PB12 (pota 25)    3   min    2  max    3
+01:53:49 PB13 (pota 26)  289   min  249  max  335
+01:53:49 PB15 (pota 28) 2311   min 2156  max 2470
+01:53:49 Ref. interna 1,2 V  974   min  964  max  994   (VCC aprox = 1,2 x 4095 / valor)
+01:53:49 [  312.343] PB08 (pota 45)  0 -> 1
+01:53:49 [  312.344] PB09 (pota 46)  0 -> 1
+01:53:49 [  312.568] PB15 (pota 28)  0 -> 1
+01:53:49 [  312.710] PB15 (pota 28)  0 -> 1
+01:53:49 [  312.847] PB08 (pota 45)  1 -> 0
+01:53:49 [  312.849] PB08 (pota 45)  0 -> 1
+01:53:50 [  312.944] PB08 (pota 45)  1 -> 0
+01:53:50 [  313.015] PB09 (pota 46)  1 -> 0
+01:53:50 [  313.017] PB09 (pota 46)  0 -> 1
+01:53:50 [  313.075] PB15 (pota 28)  1 -> 0
+01:53:50 [  313.166] PB09 (pota 46)  1 -> 0
+01:53:50   PB08 (pota 45)     10 flancs/s (pujades 5, baixades 5)
+01:53:50   PB09 (pota 46)      7 flancs/s (pujades 4, baixades 3)
+01:53:50 
+01:53:50 --- ADC, valor cru 0..4095 (4095 = tensio d'alimentacio del micro) ---
+01:53:50 PA00 (pota 10)    3   min    2  max    3
+01:53:50 PA01 (pota 11)    3   min    2  max    3
+01:53:50 PA02 (pota 12)    3   min    2  max    3
+01:53:50 PA03 (pota 13)    3   min    2  max    3
+01:53:50 PA04 (pota 14) 2970   min 2848  max 3085
+01:53:50 PA05 (pota 15)    3   min    2  max    3
+01:53:50 PA06 (pota 16)  733   min  731  max  749  [temperatura soldador (probable)]
+01:53:50 PA07 (pota 17)    3   min    2  max    3  [temperatura aire calent]
+01:53:50 PB00 (pota 18) 2095   min 2090  max 2137  [potenciometre AIR]
+01:53:50 PB01 (pota 19)  no es mesura  [PROTEGIT: escalfador del soldador]
+01:53:50 PB02 (pota 20)    4   min    3  max   25  [suport soldador (probable)]  (mesurat sense pull-up)
+01:53:50 PB10 (pota 21)  no es mesura  [PROTEGIT: triac aire calent, 230 V]
+01:53:50 PB11 (pota 22)  no es mesura  [PROTEGIT: rele aire calent, 230 V]
+01:53:50 PB12 (pota 25)    3   min    2  max    3
+01:53:50 PB13 (pota 26)  289   min  244  max  336
+01:53:50 > m
+01:53:50 PB15 (pota 28) 2464   min 2308  max 2626
+01:53:50 Ref. interna 1,2 V  974   min  971  max  994   (VCC aprox = 1,2 x 4095 / valor)
+01:53:50 ADC cada segon: NO
+01:53:50 [  313.543] PB15 (pota 28)  0 -> 1
+01:53:51 [  313.923] PB15 (pota 28)  1 -> 0
+01:53:51   PB08 (pota 45)  ja no canvia sense parar
+01:53:51   PB09 (pota 46)  ja no canvia sense parar
+01:53:51 [  314.343] PB08 (pota 45)  0 -> 1
+01:53:51 [  314.344] PB09 (pota 46)  0 -> 1
+01:53:51 [  314.450] PB08 (pota 45)  1 -> 0
+01:53:51 [  314.451] PB08 (pota 45)  0 -> 1
+01:53:51 [  314.547] PB08 (pota 45)  1 -> 0
+01:53:51 [  314.617] PB09 (pota 46)  1 -> 0
+01:53:51 [  314.619] PB09 (pota 46)  0 -> 1
+01:53:51 [  314.721] PB09 (pota 46)  1 -> 0
+01:53:52   PB08 (pota 45)     10 flancs/s (pujades 5, baixades 5)
+01:53:52   PB09 (pota 46)      6 flancs/s (pujades 3, baixades 3)
+01:53:53 > m
+01:53:53 ADC cada segon: SI
+01:53:53   PB08 (pota 45)  ja no canvia sense parar
+01:53:53   PB09 (pota 46)  ja no canvia sense parar
+01:53:53 
+01:53:53 --- ADC, valor cru 0..4095 (4095 = tensio d'alimentacio del micro) ---
+01:53:53 PA00 (pota 10)    3   min    2  max    3
+01:53:53 PA01 (pota 11)    3   min    2  max    3
+01:53:53 PA02 (pota 12)    3   min    2  max    4
+01:53:53 PA03 (pota 13)    3   min    2  max    4
+01:53:53 PA04 (pota 14) 2958   min 2834  max 3058
+01:53:53 PA05 (pota 15)    3   min    2  max    3
+01:53:53 PA06 (pota 16)  733   min  731  max  749  [temperatura soldador (probable)]
+01:53:53 PA07 (pota 17)    3   min    2  max    3  [temperatura aire calent]
+01:53:53 PB00 (pota 18) 1909   min 1904  max 1953  [potenciometre AIR]
+01:53:53 PB01 (pota 19)  no es mesura  [PROTEGIT: escalfador del soldador]
+01:53:53 PB02 (pota 20)    4   min    3  max   24  [suport soldador (probable)]  (mesurat sense pull-up)
+01:53:53 PB10 (pota 21)  no es mesura  [PROTEGIT: triac aire calent, 230 V]
+01:53:53 PB11 (pota 22)  no es mesura  [PROTEGIT: rele aire calent, 230 V]
+01:53:53 PB12 (pota 25)    3   min    2  max    3
+01:53:53 PB13 (pota 26)  289   min  251  max  335
+01:53:53 PB15 (pota 28) 2219   min 2063  max 2362
+01:53:53 Ref. interna 1,2 V  975   min  957  max 1015   (VCC aprox = 1,2 x 4095 / valor)
+01:53:53 [  316.343] PB08 (pota 45)  0 -> 1
+01:53:53 [  316.344] PB09 (pota 46)  0 -> 1
+01:53:53 [  316.571] PB15 (pota 28)  0 -> 1
+01:53:53 [  316.733] PB15 (pota 28)  0 -> 1
+01:53:53 [  316.847] PB08 (pota 45)  1 -> 0
+01:53:53 [  316.848] PB08 (pota 45)  0 -> 1
+01:53:54 [  316.943] PB08 (pota 45)  1 -> 0
+01:53:54 [  317.002] PB15 (pota 28)  1 -> 0
+01:53:54 [  317.071] PB09 (pota 46)  1 -> 0
+01:53:54 [  317.073] PB09 (pota 46)  0 -> 1
+01:53:54 [  317.175] PB09 (pota 46)  1 -> 0
+01:53:54   PB08 (pota 45)     10 flancs/s (pujades 5, baixades 5)
+01:53:54   PB09 (pota 46)      7 flancs/s (pujades 4, baixades 3)
+01:53:54 
+01:53:54 --- ADC, valor cru 0..4095 (4095 = tensio d'alimentacio del micro) ---
+01:53:54 PA00 (pota 10)    3   min    2  max    3
+01:53:54 PA01 (pota 11)    3   min    2  max    3
+01:53:54 PA02 (pota 12)    3   min    2  max    3
+01:53:54 PA03 (pota 13)    3   min    2  max    3
+01:53:54 PA04 (pota 14) 2975   min 2866  max 3100
+01:53:54 PA05 (pota 15)    3   min    2  max    3
+01:53:54 PA06 (pota 16)  733   min  731  max  749  [temperatura soldador (probable)]
+01:53:54 PA07 (pota 17)    3   min    2  max    3  [temperatura aire calent]
+01:53:54 PB00 (pota 18) 1906   min 1892  max 1950  [potenciometre AIR]
+01:53:54 PB01 (pota 19)  no es mesura  [PROTEGIT: escalfador del soldador]
+01:53:54 PB02 (pota 20)    4   min    3  max   25  [suport soldador (probable)]  (mesurat sense pull-up)
+01:53:54 PB10 (pota 21)  no es mesura  [PROTEGIT: triac aire calent, 230 V]
+01:53:54 PB11 (pota 22)  no es mesura  [PROTEGIT: rele aire calent, 230 V]
+01:53:54 PB12 (pota 25)    3   min    2  max    3
+01:53:54 PB13 (pota 26)  290   min  261  max  336
+01:53:54 PB15 (pota 28) 2444   min 2278  max 2597
+01:53:54 Ref. interna 1,2 V  974   min  966  max  994   (VCC aprox = 1,2 x 4095 / valor)
+01:53:54 [  317.543] PB15 (pota 28)  0 -> 1
+01:53:55 [  317.909] PB15 (pota 28)  1 -> 0
+01:53:55   PB08 (pota 45)  ja no canvia sense parar
+01:53:55   PB09 (pota 46)  ja no canvia sense parar
+01:53:55 
+01:53:55 --- ADC, valor cru 0..4095 (4095 = tensio d'alimentacio del micro) ---
+01:53:55 PA00 (pota 10)    3   min    2  max    3
+01:53:55 PA01 (pota 11)    3   min    2  max    3
+01:53:55 PA02 (pota 12)    3   min    2  max    4
+01:53:55 PA03 (pota 13)    3   min    2  max    3
+01:53:55 PA04 (pota 14) 2966   min 2853  max 3064
+01:53:55 PA05 (pota 15)    3   min    2  max    3
+01:53:55 PA06 (pota 16)  732   min  730  max  748  [temperatura soldador (probable)]
+01:53:55 PA07 (pota 17)    3   min    2  max    3  [temperatura aire calent]
+01:53:55 PB00 (pota 18) 1707   min 1698  max 1748  [potenciometre AIR]
+01:53:55 PB01 (pota 19)  no es mesura  [PROTEGIT: escalfador del soldador]
+01:53:55 PB02 (pota 20)    4   min    3  max   24  [suport soldador (probable)]  (mesurat sense pull-up)
+01:53:55 PB10 (pota 21)  no es mesura  [PROTEGIT: triac aire calent, 230 V]
+01:53:55 PB11 (pota 22)  no es mesura  [PROTEGIT: rele aire calent, 230 V]
+01:53:55 PB12 (pota 25)    3   min    2  max    3
+01:53:55 PB13 (pota 26)  289   min  250  max  336
+01:53:55 PB15 (pota 28) 2327   min 2171  max 2476
+01:53:55 Ref. interna 1,2 V  974   min  970  max  998   (VCC aprox = 1,2 x 4095 / valor)
+01:53:55 [  318.343] PB08 (pota 45)  0 -> 1
+01:53:55 [  318.344] PB09 (pota 46)  0 -> 1
+01:53:55 [  318.568] PB15 (pota 28)  0 -> 1
+01:53:55 [  318.709] PB15 (pota 28)  0 -> 1
+01:53:55 [  318.847] PB08 (pota 45)  1 -> 0
+01:53:55 [  318.849] PB08 (pota 45)  0 -> 1
+01:53:56 [  318.943] PB08 (pota 45)  1 -> 0
+01:53:56 [  319.013] PB09 (pota 46)  1 -> 0
+01:53:56 [  319.015] PB09 (pota 46)  0 -> 1
+01:53:56 [  319.081] PB15 (pota 28)  1 -> 0
+01:53:56 [  319.166] PB09 (pota 46)  1 -> 0
+01:53:56   PB08 (pota 45)     10 flancs/s (pujades 5, baixades 5)
+01:53:56   PB09 (pota 46)      7 flancs/s (pujades 4, baixades 3)
+01:53:56 
+01:53:56 --- ADC, valor cru 0..4095 (4095 = tensio d'alimentacio del micro) ---
+01:53:56 PA00 (pota 10)    3   min    2  max    4
+01:53:56 PA01 (pota 11)    3   min    2  max    3
+01:53:56 PA02 (pota 12)    3   min    2  max    3
+01:53:56 PA03 (pota 13)    3   min    2  max    3
+01:53:56 PA04 (pota 14) 2968   min 2846  max 3086
+01:53:56 PA05 (pota 15)    3   min    2  max    3
+01:53:56 PA06 (pota 16)  732   min  731  max  750  [temperatura soldador (probable)]
+01:53:56 PA07 (pota 17)    3   min    3  max    3  [temperatura aire calent]
+01:53:56 PB00 (pota 18) 1421   min 1417  max 1451  [potenciometre AIR]
+01:53:56 PB01 (pota 19)  no es mesura  [PROTEGIT: escalfador del soldador]
+01:53:56 PB02 (pota 20)    4   min    3  max   24  [suport soldador (probable)]  (mesurat sense pull-up)
+01:53:56 PB10 (pota 21)  no es mesura  [PROTEGIT: triac aire calent, 230 V]
+01:53:56 PB11 (pota 22)  no es mesura  [PROTEGIT: rele aire calent, 230 V]
+01:53:56 PB12 (pota 25)    3   min    2  max    3
+01:53:56 PB13 (pota 26)  289   min  261  max  335
+01:53:56 PB15 (pota 28) 2471   min 2312  max 2622
+01:53:56 Ref. interna 1,2 V  975   min  972  max  996   (VCC aprox = 1,2 x 4095 / valor)
+01:53:56 [  319.543] PB15 (pota 28)  0 -> 1
+01:53:57 [  319.916] PB15 (pota 28)  1 -> 0
+01:53:57   PB08 (pota 45)  ja no canvia sense parar
+01:53:57   PB09 (pota 46)  ja no canvia sense parar
+01:53:57 
+01:53:57 --- ADC, valor cru 0..4095 (4095 = tensio d'alimentacio del micro) ---
+01:53:57 PA00 (pota 10)    3   min    2  max    3
+01:53:57 PA01 (pota 11)    3   min    3  max    4
+01:53:57 PA02 (pota 12)    3   min    2  max    3
+01:53:57 PA03 (pota 13)    3   min    2  max    3
+01:53:57 PA04 (pota 14) 2970   min 2848  max 3081
+01:53:57 PA05 (pota 15)    3   min    2  max    3
+01:53:57 PA06 (pota 16)  732   min  731  max  746  [temperatura soldador (probable)]
+01:53:57 PA07 (pota 17)    3   min    2  max    3  [temperatura aire calent]
+01:53:57 PB00 (pota 18) 1318   min 1314  max 1355  [potenciometre AIR]
+01:53:57 PB01 (pota 19)  no es mesura  [PROTEGIT: escalfador del soldador]
+01:53:57 PB02 (pota 20)    4   min    3  max   24  [suport soldador (probable)]  (mesurat sense pull-up)
+01:53:57 PB10 (pota 21)  no es mesura  [PROTEGIT: triac aire calent, 230 V]
+01:53:57 PB11 (pota 22)  no es mesura  [PROTEGIT: rele aire calent, 230 V]
+01:53:57 PB12 (pota 25)    3   min    2  max    3
+01:53:57 PB13 (pota 26)  289   min  261  max  336
+01:53:57 PB15 (pota 28) 2341   min 2187  max 2492
+01:53:57 Ref. interna 1,2 V  974   min  957  max  996   (VCC aprox = 1,2 x 4095 / valor)
+01:53:57 [  320.343] PB08 (pota 45)  0 -> 1
+01:53:57 [  320.344] PB09 (pota 46)  0 -> 1
+01:53:57 [  320.567] PB15 (pota 28)  0 -> 1
+01:53:57 [  320.709] PB15 (pota 28)  0 -> 1
+01:53:57 [  320.848] PB08 (pota 45)  1 -> 0
+01:53:57 [  320.849] PB08 (pota 45)  0 -> 1
+01:53:58 [  320.944] PB08 (pota 45)  1 -> 0
+01:53:58 [  321.013] PB09 (pota 46)  1 -> 0
+01:53:58 [  321.015] PB09 (pota 46)  0 -> 1
+01:53:58 [  321.086] PB15 (pota 28)  1 -> 0
+01:53:58 [  321.168] PB09 (pota 46)  1 -> 0
+01:53:58   PB08 (pota 45)     10 flancs/s (pujades 5, baixades 5)
+01:53:58   PB09 (pota 46)      7 flancs/s (pujades 4, baixades 3)
+01:53:58 
+01:53:58 --- ADC, valor cru 0..4095 (4095 = tensio d'alimentacio del micro) ---
+01:53:58 PA00 (pota 10)    3   min    2  max    3
+01:53:58 PA01 (pota 11)    3   min    2  max    4
+01:53:58 PA02 (pota 12)    3   min    2  max    3
+01:53:58 PA03 (pota 13)    3   min    2  max    3
+01:53:58 PA04 (pota 14) 2963   min 2852  max 3082
+01:53:58 PA05 (pota 15)    3   min    2  max    3
+01:53:58 PA06 (pota 16)  733   min  731  max  746  [temperatura soldador (probable)]
+01:53:58 PA07 (pota 17)    3   min    2  max    3  [temperatura aire calent]
+01:53:58 PB00 (pota 18)  917   min  893  max  951  [potenciometre AIR]
+01:53:58 PB01 (pota 19)  no es mesura  [PROTEGIT: escalfador del soldador]
+01:53:58 PB02 (pota 20)    4   min    3  max   24  [suport soldador (probable)]  (mesurat sense pull-up)
+01:53:58 PB10 (pota 21)  no es mesura  [PROTEGIT: triac aire calent, 230 V]
+01:53:58 PB11 (pota 22)  no es mesura  [PROTEGIT: rele aire calent, 230 V]
+01:53:58 PB12 (pota 25)    3   min    2  max    3
+01:53:58 PB13 (pota 26)  289   min  249  max  335
+01:53:58 PB15 (pota 28) 2480   min 2316  max 2632
+01:53:58 Ref. interna 1,2 V  974   min  966  max 1004   (VCC aprox = 1,2 x 4095 / valor)
+01:53:58 [  321.542] PB15 (pota 28)  0 -> 1
+01:53:59 [  321.919] PB15 (pota 28)  1 -> 0
+01:53:59   PB08 (pota 45)  ja no canvia sense parar
+01:53:59   PB09 (pota 46)  ja no canvia sense parar
+01:53:59 
+01:53:59 --- ADC, valor cru 0..4095 (4095 = tensio d'alimentacio del micro) ---
+01:53:59 PA00 (pota 10)    3   min    2  max    3
+01:53:59 PA01 (pota 11)    3   min    2  max    3
+01:53:59 PA02 (pota 12)    3   min    2  max    3
+01:53:59 PA03 (pota 13)    3   min    2  max    3
+01:53:59 PA04 (pota 14) 2969   min 2854  max 3086
+01:53:59 PA05 (pota 15)    3   min    2  max    4
+01:53:59 PA06 (pota 16)  732   min  731  max  749  [temperatura soldador (probable)]
+01:53:59 PA07 (pota 17)    3   min    2  max    3  [temperatura aire calent]
+01:53:59 PB00 (pota 18)    3   min    2  max    3  [potenciometre AIR]
+01:53:59 PB01 (pota 19)  no es mesura  [PROTEGIT: escalfador del soldador]
+01:53:59 PB02 (pota 20)    4   min    3  max   25  [suport soldador (probable)]  (mesurat sense pull-up)
+01:53:59 PB10 (pota 21)  no es mesura  [PROTEGIT: triac aire calent, 230 V]
+01:53:59 PB11 (pota 22)  no es mesura  [PROTEGIT: rele aire calent, 230 V]
+01:53:59 PB12 (pota 25)    3   min    2  max    3
+01:53:59 PB13 (pota 26)  287   min  257  max  336
+01:53:59 PB15 (pota 28) 2307   min 2140  max 2472
+01:53:59 Ref. interna 1,2 V  973   min  954  max  988   (VCC aprox = 1,2 x 4095 / valor)
+01:53:59 [  322.343] PB08 (pota 45)  0 -> 1
+01:53:59 [  322.344] PB09 (pota 46)  0 -> 1
+01:53:59 [  322.568] PB15 (pota 28)  0 -> 1
+01:53:59 [  322.710] PB15 (pota 28)  0 -> 1
+01:53:59 [  322.847] PB08 (pota 45)  1 -> 0
+01:53:59 [  322.849] PB08 (pota 45)  0 -> 1
+01:54:00 [  322.944] PB08 (pota 45)  1 -> 0
+01:54:00 [  323.014] PB09 (pota 46)  1 -> 0
+01:54:00 [  323.016] PB09 (pota 46)  0 -> 1
+01:54:00 [  323.083] PB15 (pota 28)  1 -> 0
+01:54:00 [  323.167] PB09 (pota 46)  1 -> 0
+01:54:00   PB08 (pota 45)     10 flancs/s (pujades 5, baixades 5)
+01:54:00   PB09 (pota 46)      7 flancs/s (pujades 4, baixades 3)
+01:54:00 
+01:54:00 --- ADC, valor cru 0..4095 (4095 = tensio d'alimentacio del micro) ---
+01:54:00 PA00 (pota 10)    3   min    2  max    3
+01:54:00 PA01 (pota 11)    3   min    2  max    3
+01:54:00 PA02 (pota 12)    3   min    2  max    3
+01:54:00 PA03 (pota 13)    3   min    2  max    3
+01:54:00 PA04 (pota 14) 2968   min 2862  max 3082
+01:54:00 PA05 (pota 15)    3   min    2  max    3
+01:54:00 PA06 (pota 16)  733   min  730  max  751  [temperatura soldador (probable)]
+01:54:00 PA07 (pota 17)    3   min    2  max    3  [temperatura aire calent]
+01:54:00 PB00 (pota 18)    3   min    2  max    3  [potenciometre AIR]
+01:54:00 PB01 (pota 19)  no es mesura  [PROTEGIT: escalfador del soldador]
+01:54:00 PB02 (pota 20)    4   min    3  max   24  [suport soldador (probable)]  (mesurat sense pull-up)
+01:54:00 PB10 (pota 21)  no es mesura  [PROTEGIT: triac aire calent, 230 V]
+01:54:00 PB11 (pota 22)  no es mesura  [PROTEGIT: rele aire calent, 230 V]
+01:54:00 PB12 (pota 25)    3   min    2  max    3
+01:54:00 PB13 (pota 26)  287   min  247  max  333
+01:54:00 PB15 (pota 28) 2438   min 2272  max 2632
+01:54:00 Ref. interna 1,2 V  974   min  946  max  993   (VCC aprox = 1,2 x 4095 / valor)
+01:54:00 [  323.542] PB15 (pota 28)  0 -> 1
+01:54:00 [  323.709] PB15 (pota 28)  0 -> 1
+01:54:01 [  323.933] PB15 (pota 28)  1 -> 0
+01:54:01 > m
+01:54:01 ADC cada segon: NO
+01:54:01   PB08 (pota 45)  ja no canvia sense parar
+01:54:01   PB09 (pota 46)  ja no canvia sense parar
+01:54:01 [  324.343] PB08 (pota 45)  0 -> 1
+01:54:01 [  324.344] PB09 (pota 46)  0 -> 1
+01:54:01 [  324.450] PB08 (pota 45)  1 -> 0
+01:54:01 [  324.451] PB08 (pota 45)  0 -> 1
+01:54:01 [  324.547] PB08 (pota 45)  1 -> 0
+01:54:01 [  324.617] PB09 (pota 46)  1 -> 0
+01:54:01 [  324.618] PB09 (pota 46)  0 -> 1
+01:54:01 [  324.720] PB09 (pota 46)  1 -> 0
+01:54:02   PB08 (pota 45)     10 flancs/s (pujades 5, baixades 5)
+01:54:02   PB09 (pota 46)      6 flancs/s (pujades 3, baixades 3)
+01:54:03   PB08 (pota 45)  ja no canvia sense parar
+01:54:03   PB09 (pota 46)  ja no canvia sense parar
+01:54:03 [  326.343] PB08 (pota 45)  0 -> 1
+01:54:03 [  326.344] PB09 (pota 46)  0 -> 1
+01:54:03 [  326.450] PB08 (pota 45)  1 -> 0
+01:54:03 [  326.451] PB08 (pota 45)  0 -> 1
+01:54:03 [  326.547] PB08 (pota 45)  1 -> 0
+01:54:03 [  326.616] PB09 (pota 46)  1 -> 0
+01:54:03 [  326.618] PB09 (pota 46)  0 -> 1
+01:54:03 [  326.720] PB09 (pota 46)  1 -> 0
+01:54:04   PB08 (pota 45)     10 flancs/s (pujades 5, baixades 5)
+01:54:04   PB09 (pota 46)      6 flancs/s (pujades 3, baixades 3)

@@ -1,0 +1,116 @@
+  avis: SetCommState error 31, continuo
+[   40.092] PB04 (pota 40)  1 -> 0  [display TM1640B SCLK]
+[   40.092] PB04 (pota 40)  0 -> 1  [display TM1640B SCLK]
+[   40.188] PA11 (pota 32)  0 -> 1
+[   40.306] PB04 (pota 40)  1 -> 0  [display TM1640B SCLK]
+[   40.732] PB05 (pota 41)  1 -> 0  [display TM1640B DIN]
+[   40.735] PB05 (pota 41)  0 -> 1  [display TM1640B DIN]
+  PB04 (pota 40)      8 flancs/s (pujades 4, baixades 4)  [display TM1640B SCLK]
+[   41.392] PB05 (pota 41)  1 -> 0  [display TM1640B DIN]
+[   41.394] PB05 (pota 41)  0 -> 1  [display TM1640B DIN]
+[   41.813] PB05 (pota 41)  1 -> 0  [display TM1640B DIN]
+[   41.815] PB05 (pota 41)  0 -> 1  [display TM1640B DIN]
+  PB08 (pota 45)      5 flancs/s (pujades 2, baixades 3)
+  PB09 (pota 46)      6 flancs/s (pujades 3, baixades 3)
+[   42.395] PB05 (pota 41)  1 -> 0  [display TM1640B DIN]
+[   42.397] PB05 (pota 41)  0 -> 1  [display TM1640B DIN]
+[   42.815] PB05 (pota 41)  1 -> 0  [display TM1640B DIN]
+[   42.817] PB05 (pota 41)  0 -> 1  [display TM1640B DIN]
+[   43.235] PB05 (pota 41)  1 -> 0  [display TM1640B DIN]
+[   43.237] PB05 (pota 41)  0 -> 1  [display TM1640B DIN]
+[   43.656] PB05 (pota 41)  1 -> 0  [display TM1640B DIN]
+[   43.658] PB05 (pota 41)  0 -> 1  [display TM1640B DIN]
+  PB04 (pota 40)  ja no canvia sense parar  [display TM1640B SCLK]
+[   43.968] PB04 (pota 40)  0 -> 1  [display TM1640B SCLK]
+[   44.092] PB04 (pota 40)  1 -> 0  [display TM1640B SCLK]
+[   44.093] PB04 (pota 40)  0 -> 1  [display TM1640B SCLK]
+[   44.218] PB04 (pota 40)  1 -> 0  [display TM1640B SCLK]
+
+--- Estat dels pins ---
+PC13 (pota  2)  1  [interruptor DC POWER]
+PC14 (pota  3)  1  [boto TEST VOLTAGE/OUTPUT DISPLAY]
+PC15 (pota  4)  0
+PD00 (pota  5)  1
+PD01 (pota  6)  1
+PA00 (pota 10)  0
+PA01 (pota 11)  0
+PA02 (pota 12)  0
+PA03 (pota 13)  0
+PA04 (pota 14)  0
+PA05 (pota 15)  0
+PA06 (pota 16)  1  [temperatura soldador (probable)]
+PA07 (pota 17)  1  [temperatura aire calent]
+PB00 (pota 18)  1  [potenciometre AIR]
+PB01 (pota 19)  0  [PROTEGIT: escalfador del soldador]
+PB02 (pota 20)  1  [suport soldador (probable)]
+PB10 (pota 21)  0  [PROTEGIT: triac aire calent, 230 V]
+PB11 (pota 22)  0  [PROTEGIT: rele aire calent, 230 V]
+PB12 (pota 25)  0
+PB13 (pota 26)  0
+PB14 (pota 27)  1  [boto K4 (soldador -)]
+PB15 (pota 28)  1
+PA08 (pota 29)  0  [control del ventilador, no es governa]
+PA09 (pota 30)  -  [UART TX diagnostic]
+PA10 (pota 31)  -  [UART RX diagnostic]
+PA11 (pota 32)  1
+PA12 (pota 33)  1  [boto K3 (soldador +)]
+PD06 (pota 35)  1  [sensor del suport de la pistola]
+PD07 (pota 36)  1  [boto AUTO/MAN]
+PA15 (pota 38)  1  [interruptor SOLDER]
+PB03 (pota 39)  1  [interruptor REWORK]
+PB04 (pota 40)  1  [display TM1640B SCLK]
+PB05 (pota 41)  1  [display TM1640B DIN]
+PB06 (pota 42)  1  [boto K1 (aire +)]
+PB07 (pota 43)  1  [boto K2 (aire -)]
+PD03 (pota 44)  0  [BOOT0]
+PB08 (pota 45)  1
+PB09 (pota 46)  1
+PA13 (pota 34) i PA14 (pota 37): SWD, no es llegeixen
+[   44.306] PB15 (pota 28)  0 -> 1
+[   44.698] PB15 (pota 28)  1 -> 0
+[   44.963] PB05 (pota 41)  1 -> 0  [display TM1640B DIN]
+[   44.965] PB05 (pota 41)  0 -> 1  [display TM1640B DIN]
+  PB04 (pota 40)      9 flancs/s (pujades 5, baixades 4)  [display TM1640B SCLK]
+[   45.398] PB05 (pota 41)  1 -> 0  [display TM1640B DIN]
+[   45.400] PB05 (pota 41)  0 -> 1  [display TM1640B DIN]
+[   45.819] PB05 (pota 41)  1 -> 0  [display TM1640B DIN]
+[   45.822] PB05 (pota 41)  0 -> 1  [display TM1640B DIN]
+[   46.240] PB05 (pota 41)  1 -> 0  [display TM1640B DIN]
+[   46.242] PB05 (pota 41)  0 -> 1  [display TM1640B DIN]
+[   46.661] PB05 (pota 41)  1 -> 0  [display TM1640B DIN]
+[   46.663] PB05 (pota 41)  0 -> 1  [display TM1640B DIN]
+  PB04 (pota 40)  ja no canvia sense parar  [display TM1640B SCLK]
+[   46.975] PB04 (pota 40)  0 -> 1  [display TM1640B SCLK]
+[   47.100] PB04 (pota 40)  1 -> 0  [display TM1640B SCLK]
+[   47.100] PB04 (pota 40)  0 -> 1  [display TM1640B SCLK]
+[   47.225] PB04 (pota 40)  1 -> 0  [display TM1640B SCLK]
+
+--- ADC, valor cru 0..4095 (4095 = tensio d'alimentacio del micro) ---
+PA00 (pota 10)  116   min  115  max  116
+PA01 (pota 11)    3   min    2  max    3
+PA02 (pota 12)    3   min    2  max    4
+PA03 (pota 13)    3   min    2  max    3
+PA04 (pota 14) 1519   min 1518  max 1520
+PA05 (pota 15)    3   min    2  max    3
+PA06 (pota 16) 3016   min 3014  max 3018  [temperatura soldador (probable)]
+PA07 (pota 17) 2960   min 2957  max 2962  [temperatura aire calent]
+PB00 (pota 18) 4067   min 4060  max 4068  [potenciometre AIR]
+PB01 (pota 19)  no es mesura  [PROTEGIT: escalfador del soldador]
+PB02 (pota 20) 4067   min 4060  max 4068  [suport soldador (probable)]  (mesurat sense pull-up)
+PB10 (pota 21)  no es mesura  [PROTEGIT: triac aire calent, 230 V]
+PB11 (pota 22)  no es mesura  [PROTEGIT: rele aire calent, 230 V]
+PB12 (pota 25)    3   min    2  max    3
+PB13 (pota 26)  293   min  269  max  342
+PB15 (pota 28) 2558   min 2414  max 2711
+Ref. interna 1,2 V  973   min  971  max  975   (VCC aprox = 1,2 x 4095 / valor)
+[   47.619] PB15 (pota 28)  0 -> 1
+[   47.966] PB15 (pota 28)  1 -> 0
+  PB04 (pota 40)      9 flancs/s (pujades 5, baixades 4)  [display TM1640B SCLK]
+[   47.980] PB15 (pota 28)  0 -> 1
+[   48.100] PB15 (pota 28)  1 -> 0
+[   48.502] PB05 (pota 41)  1 -> 0  [display TM1640B DIN]
+[   48.504] PB05 (pota 41)  0 -> 1  [display TM1640B DIN]
+[   48.925] PB05 (pota 41)  1 -> 0  [display TM1640B DIN]
+[   48.927] PB05 (pota 41)  0 -> 1  [display TM1640B DIN]
+
+[rebuts 5517 bytes]

@@ -1,0 +1,11 @@
+# build output, chip backups and local tools
+build/
+flash_anterior_*.bin
+__pycache__/
+tools/pio/
+tools/xhsc-isp/
+# local notes
+temp/
+docs_ca/
+CLAUDE.md
+.claude/
