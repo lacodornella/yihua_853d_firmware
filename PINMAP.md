@@ -64,6 +64,27 @@ All switches, buttons and contact sensors need the internal pull-up. J2 VCC also
 
 If a button or display does not respond, check the solder joints of the HC32 first. That was the cause on this board.
 
+## Photos
+
+**Component side.** The HC32 is U8, below J1 and J2. The DC supply is on the left, the iron triac at the bottom centre, and
+the 230 V area (JK2, U13, CON13/14/15) at the bottom right.
+
+![Component side of the board](docs/images/pcb-components.jpg)
+
+**Front side**, with displays, buttons, potentiometers, the iron connector (CON2) and the USB port.
+
+![Front side of the board](docs/images/pcb-front.jpg)
+
+**Microcontroller area.** J2 is the slanted header used for flashing.
+
+![Microcontroller, J1, J2 and buzzer](docs/images/mcu-area.jpg)
+
+**Wiring with the board installed.**
+
+![Board installed in the chassis](docs/images/wiring.jpg)
+
+The transformer and gun photos are in their own sections below.
+
 ## Displays: TM1640B
 Segments: SEG1 = e, SEG2 = d, SEG3 = dot, SEG4 = c, SEG5 = g, SEG6 = f, SEG7 = a, SEG8 = b.
 
@@ -119,6 +140,8 @@ Above 225 C the values are extrapolated.
 HANDLE = blue, GND = green, SENSOR = red, FAN- = white, FAN+ = brown, HOT x2. CON12 takes red, green and blue; CON7 takes
 white and brown.
 
+![Inside the hot-air handle](docs/images/hot-air-handle.jpg)
+
 ### Fan voltage: pin 15
 CON7 brown (FAN+) -> R95 (100k) -> node -> R101 (10k) -> GND; node -> R102 (1k) -> pin 15 (measured). The scale is
 x11, about 13.6 mV per count (calculated).
@@ -147,6 +170,9 @@ pin 32 --R4 200k--R7 10k--+-- U3 pin 3 (+)      U3 pin 1 -- R17 -- Q2 -- R14 -- 
 - VOLTAGE potentiometer: pin 1 GND, wiper to pin 10 of the micro, pin 3 VCC.
 - The current shunt is R29, 0.1 ohm 1 % (blue resistor), amplified by U19 (OP07C).
 - Relay JK1 (24 V) seems to select the 10 V or 20 V transformer tap from the output voltage, without the micro (deduced).
+
+- **Capacitor E4, beside the output terminals, is marked 100 uF 16 V** (photo). It is not known whether it sits directly across
+  the output. Until that is checked, **do not set more than 15 V**.
 
 ### Voltage and current calibration
 With a load that measures 82.8 ohm:
@@ -181,6 +207,9 @@ The load measured 3.4 ohm including 0.6 to 0.8 ohm of test leads, so it was real
 ## Other parts
 - **Transformer YH-EI76*45AA (label).** Input 220-240 V, red-red. Outputs: 26 V blue-blue; 10 V yellow-yellow, two windings;
   30 V red-red; 0-10-20 V black-white-red.
+
+  ![Transformer label](docs/images/transformer.jpg)
+
 - **USB port:** charging only. Its 5 V comes from a 7805 on the base chassis, on CON8. The board has another regulator,
   L7805CV (U6).
 - **U20** (marked A63A, probably LM321) with R88/R90 (0.2 ohm): probably fan current (deduced).

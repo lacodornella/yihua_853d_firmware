@@ -42,5 +42,6 @@ Pin-by-pin details are in [PINMAP.md](PINMAP.md).
 - Pins 25 and 28 have a trace but an unknown function. Pins 4, 5, 6 and 46 look unused. Do not drive any of them.
 - Fan voltage scale (x11) is calculated, not compared with a multimeter.
 - Whether the board GND is isolated from the mains.
-- Voltage rating of the output capacitor (believed 25 V, 100 uF) and of the input capacitor.
+- Whether E4 (100 uF, 16 V) is directly across the DC output. If it is, 20 V exceeds its rating. Also the voltage rating of the
+  input capacitor.
 - Idea: a constant-current mode for the DC supply, using the AUTO/MAN button, which currently does nothing.

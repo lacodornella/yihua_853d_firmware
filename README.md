@@ -64,7 +64,9 @@ A switch that is already at I when the station powers up does nothing (`Er0`) un
   3 s. Then it ramps up again from 0.
 - **V blinking:** the output has been below the set voltage for 1 s. The transformer cannot deliver that much current at
   that voltage. This is only a warning.
-- The output capacitor is believed to be rated 25 V. Do not raise the limit without checking it.
+- **Do not go above 15 V until capacitor E4 has been checked.** E4, beside the output terminals, is marked 100 uF **16 V**. If it
+  is across the output, 20 V could make it fail or burst. To restore the original range, set `PSU_MV_MAX` to 15000 and
+  `PSU_DUTY_MAX` to 1720 in `src/psu.h`.
 - The TEST VOLTAGE / OUTPUT DISPLAY button selects what V shows. Pressed in = external test voltage, with A blank.
 
 ### What V and A show with DC POWER at O
@@ -153,7 +155,7 @@ Use it only with the station unplugged, powered from USB.
 | `src/iron.h`, `src/air.h`, `src/psu.h` | regulation and protections, with no register access |
 | `src/main.c` | diagnostic firmware |
 | `src/board_config.h` | pin assignments |
-| `PINMAP.md` | pin map, circuit notes, measurements and calibration |
+| `PINMAP.md` | pin map, circuit notes, measurements, calibration and board photos |
 | `CONTEXT.md` | project background, design decisions and open points |
 | `registres/` | serial logs of the measurements |
 | `vendor/` | third-party headers, see [vendor/ORIGEN.md](vendor/ORIGEN.md) |
