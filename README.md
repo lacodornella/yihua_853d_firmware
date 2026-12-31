@@ -20,8 +20,8 @@ It controls the soldering iron, the 230 V hot-air gun, and the adjustable DC sup
 |---|---|---|
 | Fan | speed control, supply voltage reading (0 / 9.4 / 29.1 V) | |
 | Soldering iron | up to 300 C, checked with a probe at 250 C | 350 and 400 C, standby, `SBY` |
-| Hot air | heating and regulation; calibrated at 90, 177 and 225 C | above 225 C (extrapolated), stopping in the cradle |
-| DC supply | up to 14.5 V, current reading, cut-off between 2.0 and 2.2 A with automatic retry | 15 to 20 V, low-output warning, buzzer |
+| Hot air | heating and regulation; calibrated at 90, 177 and 225 C; heater cut-off and fan stop in the cradle | above 225 C (extrapolated) |
+| DC supply | reaches 20 V; current reading; cut-off between 2.0 and 2.2 A at about 5.7 V, with automatic retry | 2 A at higher voltages, low-output warning, buzzer |
 | TEST VOLTAGE input | reads a false value (about 30 V) with nothing connected: **do not use it** | |
 
 Everything was also run in a CPU emulator with fault scenarios (stuck program, dead ADC, open sensor, shorted triac,

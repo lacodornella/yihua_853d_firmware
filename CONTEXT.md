@@ -36,7 +36,8 @@ Pin-by-pin details are in [PINMAP.md](PINMAP.md).
 - The unregulated input is about 28 V without load [M] and drops with load, so 20 V is probably not available at 2 A [D].
 
 ## Open points
-- Test on the mains: 20 V range, low-output warning, buzzer, stopping in the cradle, iron at 350 and 400 C, standby and `SBY`.
+- Test on the mains: 2 A at higher voltages, low-output warning, buzzer, iron at 350 and 400 C, standby and `SBY`.
+  The supply reached 20 V, but see E4 below before using more than 15 V.
 - Pin 12 (TEST VOLTAGE) reads 1.46 V with nothing connected. The path to R61/R64 and the 9.09 k to GND are good [M].
   A solder bridge between pins 11 and 12 was removed; their separation has not been rechecked.
 - Pins 25 and 28 have a trace but an unknown function. Pins 4, 5, 6 and 46 look unused. Do not drive any of them.
